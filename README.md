@@ -12,13 +12,15 @@ Owner – Can manage their store ratings and view customer feedback.
 
 Admin – Can manage all stores, users, and ratings.Store owners can view and manage ratings.
 
-Users can submit ratings with:
 
-Numerical score (1–5)
+1. Users can submit ratings with:
 
-Comment
+2. Numerical score (1–5)
 
-Clean and responsive frontend interface.
+3. Comment
+
+4. Clean and responsive frontend interface.
+
 🛠️ Technologies Used
 
 Frontend: React, Axios, HTML, CSS
@@ -27,19 +29,7 @@ Backend: Node.js, Express
 
 Database: MongoDB / Mongoose
 
-Others: Git, GitHub for version control
-
-/
-├── backend/          # Node.js + Express API
-│   ├── models/       # Mongoose models
-│   ├── routes/       # API routes
-│   └── server.js     # Main backend entry point
-├── frontend/         # React application
-│   ├── src/
-│   └── package.json
-└── .gitignore
-
-.
+Others: Git, GitHub for version control.
 
 📸 Screenshots:
 
